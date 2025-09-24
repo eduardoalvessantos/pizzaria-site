@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pizzaria & Hamburgueria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🍕 Pizzaria & 🍔 Hamburgueria</h1>
+    <p>Peça agora pelo WhatsApp!</p>
+  </header>
+
+  <main>
+    <section id="cardapio">
+      <h2>🍕 Pizzas</h2>
+
+      <div class="produto">
+        <img src="img/pizza_calabresa.jpg.jpg" alt="Pizza Calabresa" />
+        <div class="info">
+          <h3>Pizza Calabresa</h3>
+          <p>Molho, queijo, calabresa, cebola</p>
+          <span class="preco">R$ 39,90</span>
+          <button onclick="adicionarAoCarrinho('Pizza Calabresa', 39.90)">Adicionar</button>
+        </div>
+      </div>
+
+      <div class="produto">
+        <img src="img/pizza_marguerita.jpg.jpg" alt="Pizza Marguerita" />
+        <div class="info">
+          <h3>Pizza Marguerita</h3>
+          <p>Molho, queijo, tomate, manjericão</p>
+          <span class="preco">R$ 42,00</span>
+          <button onclick="adicionarAoCarrinho('Pizza Marguerita', 42.00)">Adicionar</button>
+        </div>
+      </div>
+
+      <h2>🍔 Hambúrgueres</h2>
+
+      <div class="produto">
+        <img src="img/hamburguer_classico.jpg.jpg" alt="Hambúrguer Clássico" />
+        <div class="info">
+          <h3>Hambúrguer Clássico</h3>
+          <p>Pão, carne, queijo, alface, tomate</p>
+          <span class="preco">R$ 29,90</span>
+          <button onclick="adicionarAoCarrinho('Hambúrguer Clássico', 29.90)">Adicionar</button>
+        </div>
+      </div>
+
+      <div class="produto">
+        <img src="img/cheddar_bacon.jpg.jpg" alt="Cheddar Bacon" />
+        <div class="info">
+          <h3>Cheddar Bacon</h3>
+          <p>Pão, carne, cheddar, bacon</p>
+          <span class="preco">R$ 34,90</span>
+          <button onclick="adicionarAoCarrinho('Cheddar Bacon', 34.90)">Adicionar</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="carrinho">
+      <h2>🛒 Carrinho</h2>
+      <ul id="lista-carrinho"></ul>
+      <p><strong>Total: R$ <span id="total">0.00</span></strong></p>
+      <button id="finalizar" onclick="finalizarPedido()">Finalizar pedido via WhatsApp</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Pizzaria & Hamburgueria. Todos os direitos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
